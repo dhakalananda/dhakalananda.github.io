@@ -25,6 +25,12 @@ BSides Canberra & DeepSec 2025: Catching WordPress 0-Days on the Fly
 
 - [Slides][deepsec slides]{:target="\_blank"}
 
+## Publications
+
+Baselines Before Architecture: Evaluating Coding Agents for Autonomous Penetration Testing (2026)
+
+- [Paper][baselines paper]{:target="\_blank"}
+
 ## Media Coverage
 
 - [Nikkei Asia][nikkei]{:target="\_blank"}
@@ -58,3 +64,4 @@ BSides Canberra & DeepSec 2025: Catching WordPress 0-Days on the Fly
 [steelcon video]: https://youtu.be/t1l8bbUc-zU
 [nikkei]: https://asia.nikkei.com/business/technology/demand-for-emerging-nation-bug-bounty-hunters-grows-in-rich-countries
 [deepsec slides]: /assets/talks/deepsec-2025-slides.pdf
+[baselines paper]: https://arxiv.org/abs/2607.13085
