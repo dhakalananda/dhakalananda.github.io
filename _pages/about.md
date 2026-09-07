@@ -24,6 +24,7 @@ SteelCon 2025: Hacking Stripe Integrations to Bypass E-Commerce Payments
 BSides Canberra & DeepSec 2025: Catching WordPress 0-Days on the Fly
 
 - [Slides][deepsec slides]{:target="\_blank"}
+- [Video][deepsec video]{:target="\_blank"}
 
 ## Publications
 
@@ -64,4 +65,5 @@ Baselines Before Architecture: Evaluating Coding Agents for Autonomous Penetrati
 [steelcon video]: https://youtu.be/t1l8bbUc-zU
 [nikkei]: https://asia.nikkei.com/business/technology/demand-for-emerging-nation-bug-bounty-hunters-grows-in-rich-countries
 [deepsec slides]: /assets/talks/deepsec-2025-slides.pdf
+[deepsec video]: https://vimeo.com/showcase/12172728?video=1174742700
 [baselines paper]: https://arxiv.org/abs/2607.13085
